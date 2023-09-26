@@ -15,6 +15,8 @@ Compiling Haxe at this point will generate a `Hello.script` file, which can be a
 
 ## Workflow
 
+### Automating Haxe compliation
+
 Every time the Haxe source files are updated, `haxe build.hxml` needs to be called before re-building the game in the Defold editor.
 However, it is not necessary to do it manually everytime.
 
