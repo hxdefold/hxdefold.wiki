@@ -1,5 +1,3 @@
-# Scripts
-
 Scripts are at the core of the Defold game engine, and they contain all of the game logic of a game.
 If you are new to Defold, it is recommended that you start out by reading [this manual](https://defold.com/manuals/script/).
 
