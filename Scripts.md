@@ -110,8 +110,8 @@ Here is a (hopefully) exhaustive list of exactly what the macro does with script
 - `@property var x`: converted to `get/set` property which accesses `self.x`; generates editor property `x`
 - `@property final x`: converted to `get/never` property which accesses `self.x`; generates editor property `x`
 - `public var x`: not allowed
-` `static var x`: left as-is
-` `public static var x`: left as-is
+- `static var x`: left as-is
+- `public static var x`: left as-is
 - `var x(get, null`: left as-is
 - `var x(default, null)`: not allowed
 - `public function`: not allowed
