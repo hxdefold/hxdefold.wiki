@@ -105,16 +105,16 @@ class Animal extends Script
 
 Here is a (hopefully) exhaustive list of exactly what the macro does with script class fields.
 
-- `var x`: converted to `get/set` property which accesses `self.x`
-- `final x`: converted to `get/never` property which accesses `self.x`
-- `@property var x`: converted to `get/set` property which accesses `self.x`; generates editor property `x`
-- `@property final x`: converted to `get/never` property which accesses `self.x`; generates editor property `x`
-- `public var x`: not allowed
-- `static var x`: left as-is
-- `public static var x`: left as-is
-- `var x(get, null`: left as-is
-- `var x(default, null)`: not allowed
-- `public function`: not allowed
-- `function`: left as-is
-- `public static function`: left as-is
+- **`var x`**: converted to `get/set` property which accesses `self.x`
+- **`final x`**: converted to `get/never` property which accesses `self.x`
+- **`@property var x`**: converted to `get/set` property which accesses `self.x`; generates editor property `x`
+- **`@property final x`**: converted to `get/never` property which accesses `self.x`; generates editor property `x`
+- **`public var x`**: not allowed
+- **`static var x`**: left as-is
+- **`public static var x`**: left as-is
+- **`var x(get, null`**: left as-is
+- **`var x(default, null)`**: not allowed
+- **`public function`**: not allowed
+- **`function`**: left as-is
+- **`public static function`**: left as-is
 
