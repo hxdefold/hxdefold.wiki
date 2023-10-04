@@ -89,7 +89,7 @@ Script properties in Defold are script parameters that can be:
 - Accessed by other scripts using `Go.get()` and `Go.set()`.
 - Animated using `Go.animate()`.
 
-Script's generated through hxdefold can define such properties using the `@property` tag.
+Scripts generated through hxdefold can define such properties using the `@property` tag.
 They can also have default values assigned to them.
 
 ```haxe
