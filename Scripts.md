@@ -101,3 +101,12 @@ class Animal extends Script
 ```
 
 
+## Script class fields
+
+Here is a (hopefully) exhaustive list of exactly what the macro does with script class fields.
+
+- `var x`: converted to `get/set` property which accesses `self.x`
+- `final x`: converted to `get/never` property which accesses `self.x`
+- `public var x`: not allowed
+- `@property var x`: converted to `get/set` property which accesses `self.x`; generates editor property `x`
+
