@@ -62,7 +62,6 @@ manifest.public.der
 
 # Generated files
 /scripts
-/assets/gen
 /bit32.lua
 /luv.lua
 /socket.lua
