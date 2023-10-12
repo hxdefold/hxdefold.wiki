@@ -7,7 +7,7 @@
 
 The above should prepare the following for you:
 
-- A sample script class `Hello.hx`.
+- A sample script class `src/Hello.hx`.
 - A `build.hxml` that should be used to build the project using: `haxe build.hxml`
 
 Compiling Haxe at this point will generate a `Hello.script` file, which can be added to a game object in the Defold editor!
