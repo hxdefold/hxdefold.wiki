@@ -20,6 +20,8 @@ Of course!
 
 You just need to define externs for the Lua API that you need to use. See [issue #27](https://github.com/hxdefold/hxdefold/issues/27).
 
+We also have a library called [hxdefold-extensions](https://github.com/hxdefold/hxdefold-extensions), which is a collection of externs for various Defold extensions. It is not actively maintained, so feel free to contribute fixes to it or any externs you write yourself for other extensions!
+
 
 ### Why do I get `module X not found` for a Defold extension?
 
